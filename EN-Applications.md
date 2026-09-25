@@ -16,10 +16,6 @@ AMSS-NCKU can simulate the dynamical evolution of multiple black hole systems, s
 
 AMSS-NCKU provides high-accuracy waveform templates for ground-based and space-based detectors such as LIGO, Virgo, KAGRA, TianQin, and Taiji, supporting signal identification and parameter estimation, and contributing to the construction of the gravitational-wave transient catalog (GWTC).
 
-## Artificial Intelligence and Numerical Relativity
-
-Artificial intelligence is becoming a new tool for numerical relativity: from solving Einstein's constraint equations and accelerating initial data construction to gravitational-wave surrogate models and parameter estimation, machine learning shows potential at multiple stages. As a representative development, physics-informed neural networks (PINNs) can be used to solve the Hamilton constraint equation in binary black hole initial data.
-
 ## A Bridge from Theory to Observation
 
 Numerical relativity is the only tool connecting Einstein's theory of general relativity with the observational data of gravitational-wave detectors. AMSS-NCKU plays an indispensable role in fundamental black hole physics, gravitational-wave template libraries, and the era of multi-messenger astronomy.

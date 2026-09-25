@@ -61,7 +61,7 @@ python3 AMSS_NCKU_Program.py
 | [Environment & Dependencies](EN-Environment) | Compilers, MPI, Python packages, tips, and declaration |
 | [Input File](EN-Input-File) | Complete AMSS_NCKU_Input.py and parameter reference |
 | [Simulation Workflow](EN-Workflow) | From the input script to visualization |
-| [Applications](EN-Applications) | Binary black holes, many-body problem, GW astronomy, AI |
+| [Applications](EN-Applications) | Binary black holes, many-body problem, GW astronomy |
 | [Future Plans](EN-Future) | Highly symmetric systems and neutron star simulations |
 | [Team](EN-Team) | Developers and collaborating institutions |
 | [References](EN-References) | Representative publications |
